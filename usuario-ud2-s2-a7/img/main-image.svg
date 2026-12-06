@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#263b50"/><stop offset="1" stop-color="#0b7895"/></linearGradient>
+ <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#34495e"/><stop offset="1" stop-color="#172b3b"/></linearGradient>
+</defs>
+<rect width="1200" height="430" fill="url(#bg)"/>
+<circle cx="1030" cy="75" r="150" fill="#ffffff" opacity=".06"/>
+<circle cx="150" cy="380" r="190" fill="#ffffff" opacity=".05"/>
+<rect x="260" y="45" width="680" height="330" rx="16" fill="#dce5eb"/>
+<rect x="276" y="61" width="648" height="294" rx="7" fill="url(#screen)"/>
+<rect x="276" y="61" width="648" height="34" rx="7" fill="#e9eef2"/>
+<circle cx="298" cy="78" r="6" fill="#ed6a5e"/><circle cx="319" cy="78" r="6" fill="#f4bf4f"/><circle cx="340" cy="78" r="6" fill="#61c554"/>
+<g opacity=".95" font-family="monospace" font-size="18">
+ <text x="320" y="140" fill="#8bd5ca">&lt;main&gt;</text>
+ <text x="355" y="178" fill="#e6b566">const</text><text x="415" y="178" fill="#f2f4f8"> developer = {</text>
+ <text x="385" y="216" fill="#8bd5ca">name:</text><text x="450" y="216" fill="#e6b566">'Jane Doette',</text>
+ <text x="385" y="254" fill="#8bd5ca">role:</text><text x="440" y="254" fill="#e6b566">'Front-end ninja'</text>
+ <text x="355" y="292" fill="#f2f4f8">};</text>
+ <text x="320" y="330" fill="#8bd5ca">&lt;/main&gt;</text>
+</g>
+<path d="M210 390h780l-45 22H255z" fill="#dce5eb" opacity=".9"/>
+</svg>

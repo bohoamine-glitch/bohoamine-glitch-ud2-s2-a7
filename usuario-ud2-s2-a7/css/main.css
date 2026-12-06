@@ -1,0 +1,169 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding: 1rem;
+  color: #2d3c49;
+  font-family: Lato, Arial, sans-serif;
+  font-weight: 300;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  padding-bottom: 1rem;
+}
+
+.logo {
+  flex: 1;
+  display: block;
+}
+
+.logo img {
+  display: block;
+  width: 76px;
+  height: 76px;
+}
+
+.title {
+  flex: 4;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.title h1 {
+  padding-top: 0.5rem;
+  color: #bcbbbb;
+  font-size: 2.5rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+}
+
+.title p {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+hr {
+  margin-bottom: 1.5rem;
+  border: 0;
+  border-top: 3px solid #bcbbbb;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.featured-work h2 {
+  padding: 1rem 0 0.5rem 0.5rem;
+  color: #bcbbbb;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.items-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.item {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.item h3 {
+  margin-top: 0.65rem;
+  color: #747704;
+  font-size: 1.6rem;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.item a {
+  display: inline-block;
+  margin-top: 0.2rem;
+  color: #747704;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.item a:hover,
+.item a:focus {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 600px) {
+  body {
+    padding: 1rem;
+  }
+
+  .site-header {
+    align-items: center;
+  }
+
+  .logo img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .title h1 {
+    font-size: clamp(1.5rem, 7vw, 2.2rem);
+  }
+
+  .title p {
+    font-size: 0.75rem;
+  }
+
+  .items-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .item {
+    width: min(100%, 260px);
+    flex: none;
+  }
+
+  .featured-work h2 {
+    padding-left: 0;
+    text-align: center;
+    font-size: 2rem;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .logo img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .title h1 {
+    font-size: 1.35rem;
+  }
+}
